@@ -1,5 +1,5 @@
 import { Code2, Copy, Github, Instagram, Linkedin, Send } from 'lucide-react';
-import { PROFILE, SOCIALS } from '../data/profile';
+import { PROFILE, SITE, SOCIALS } from '../data/profile';
 import { useApp } from '../context';
 import { Reveal } from './Reveal';
 
@@ -55,9 +55,14 @@ export function Contact() {
           <span>
             © {new Date().getFullYear()} {PROFILE.name}. Designed &amp; built from scratch.
           </span>
-          <span className="mono">
-            Press <span className="kbd">/</span> to search the site
-          </span>
+          <div className="footer-meta">
+            <span className="mono">
+              v{SITE.version} · Last updated on: {SITE.lastUpdated}
+            </span>
+            <span className="mono">
+              Press <span className="kbd">/</span> to search the site
+            </span>
+          </div>
         </div>
       </footer>
     </>

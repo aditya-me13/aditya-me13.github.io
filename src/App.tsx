@@ -3,7 +3,6 @@ import { AppProvider } from './context';
 import { useTheme } from './hooks/useTheme';
 import { Nav } from './components/Nav';
 import { Hero } from './components/Hero';
-import { Ticker } from './components/Ticker';
 import { About } from './components/About';
 import { Experience } from './components/Experience';
 import { Projects } from './components/Projects';
@@ -27,7 +26,6 @@ export default function App() {
         <Nav theme={theme} onToggleTheme={toggle} />
         <main id="main">
           <Hero />
-          <Ticker />
           <About />
           <Experience />
           <Projects />

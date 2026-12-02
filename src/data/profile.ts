@@ -11,11 +11,17 @@ export const DEANS_LIST_URL = 'https://drive.google.com/drive/folders/17-1SCsglC
 export const SCHOLARSHIP_LETTERS_URL = 'https://drive.google.com/drive/folders/1hhemd0I2nJOmaeXTutOrTEVRQFr2ajG0?usp=sharing';
 
 export const CURRENT_ROLE = {
-  title: 'PLACEHOLDER_TITLE', // e.g. "Graduate Analyst"
+  title: 'Investment Banking GenAI Developer',
   team: 'PLACEHOLDER_TEAM', // e.g. "Investment Bank · Quantitative Analytics"
   company: 'Barclays',
   location: 'PLACEHOLDER_LOCATION', // e.g. "Pune, India"
-  start: 'PLACEHOLDER_START', // e.g. "Jul 2026"
+  start: 'Jul 2026',
+};
+
+/** Site release info, shown in the footer. Bump `version` in package.json and this date on every release. */
+export const SITE = {
+  version: __APP_VERSION__,
+  lastUpdated: '03 December, 2026', // dd Month, yyyy
 };
 
 /* ------------------------------------------------------------------------ */
@@ -53,19 +59,6 @@ export const SOCIALS = [
   { id: 'telegram', label: 'Telegram', handle: 'AdityaMehta1307', url: 'https://t.me/AdityaMehta1307' },
 ] as const;
 
-export const TICKER = [
-  { k: 'CPI', v: '9.41 / 10', up: true },
-  { k: 'NOW', v: 'Barclays', up: true },
-  { k: 'BARCLAYS', v: 'Pre-Placement Offer', up: true },
-  { k: "DEAN'S LIST", v: '6 of 7 semesters', up: true },
-  { k: 'FRESHMAN RANK', v: '4 / 288', up: true },
-  { k: 'SCHOLARSHIPS', v: '3 of 3 years', up: true },
-  { k: 'INTER-IIT', v: 'Tech · Cultural · Sports' },
-  { k: 'MINORS', v: 'AI · Management' },
-  { k: 'JEE ADV', v: 'AIR 4059' },
-  { k: 'GCP', v: 'Associate Cloud Engineer' },
-];
-
 /* ------------------------------------------------------------------------ */
 
 export type Experience = {
@@ -93,9 +86,14 @@ export const EXPERIENCE: Experience[] = [
     location: filled(CURRENT_ROLE.location, 'India'),
     period: `${filled(CURRENT_ROLE.start, '2026')} – Present`,
     current: true,
-    summary: 'Joined full-time after graduating, on a Pre-Placement Offer earned during my 2025 internship.',
-    points: [],
-    tags: ['Investment Banking', 'Python', 'AI'],
+    summary:
+      'Building GenAI-powered applications and workflow automations for Investment Banking BAU processes, integrating LLM capabilities with enterprise systems and APIs.',
+    points: [
+      'Design and develop LLM/GenAI applications and agentic workflows to automate complex Investment Banking processes.',
+      'Build Python-based backend services, APIs, logging and observability frameworks, with emphasis on production readiness, security and auditability.',
+      'Develop containerized document-processing and enterprise AI services, integrating authentication, data pipelines and downstream business applications.',
+    ],
+    tags: ['GenAI', 'LLMs', 'Agentic AI', 'Python', 'Observability', 'Docker', 'Investment Banking'],
   },
   {
     id: 'barclays-intern',
