@@ -626,49 +626,6 @@ ul {
   }
 }
 
-/* ---------- Ticker ---------- */
-.ticker {
-  border-block: 1px solid var(--line);
-  background: var(--bg-2);
-  overflow: hidden;
-  position: relative;
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-}
-.ticker-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 38s linear infinite;
-}
-.ticker:hover .ticker-track {
-  animation-play-state: paused;
-}
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
-.tick {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 28px;
-  font-family: var(--mono);
-  font-size: 13px;
-  border-right: 1px solid var(--line);
-  white-space: nowrap;
-}
-.tick .k {
-  color: var(--text-3);
-}
-.tick .v {
-  color: var(--text);
-  font-weight: 600;
-}
-.tick .up {
-  color: var(--accent);
-  font-size: 10px;
-}
-
 /* ---------- About ---------- */
 .about-grid {
   display: grid;
@@ -1579,6 +1536,12 @@ a.ach:hover {
 }
 .footer .mono {
   font-size: 12px;
+}
+.footer-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 /* ---------- Toast ---------- */
